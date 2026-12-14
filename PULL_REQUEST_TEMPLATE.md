@@ -1,22 +1,16 @@
-<!--
-AlgoCatalyst default PR template (org .github repo; applies to every repo without its own).
-The /pr command writes this body automatically — this is the fallback for hand-opened PRs.
-Keep the summary markers: the claude-describe bot syncs the block between them to the branch.
--->
-
-## Linked ticket
-<!-- REQUIRED for the "Verify linked issue" check. Tickets live in Linear. Write ONE line below
-     this comment, on a line of its own, with your ticket's code in capitals:
-       Closes <TEAM>-<number>       on the PR that finishes the ticket
-       Part of <TEAM>-<number>      on an earlier PR for the same ticket
-       Related to <TEAM>-<number>   on a PR that only records a decision
-     Or apply the `no-ticket` label for a trivial fix. Put no ticket code in the title, and none
-     after a word like "closes", "fixes" or "part of" anywhere else: Linear links those too. -->
+<!-- Public repository? Omit private ticket identifiers, private links and internal details everywhere, including the title and branch name. -->
+<!-- In a private repository that requires Linear, put a single line here. Use Closes <TEAM>-<number> for completion, Part of <TEAM>-<number> for partial work, or Related to <TEAM>-<number> for a related decision. -->
 
 <!-- claude:summary:start -->
 ## Summary of changes
-<!-- The claude-describe bot fills this in once the PR has commits. -->
+
+<!-- What changes for the user or maintainer? Why now? -->
 <!-- claude:summary:end -->
 
-## Notes for review
-<!-- Decisions, trade-offs, risks reviewers should know. Delete if none. -->
+## Verification
+
+<!-- How can a reviewer confirm the result? Give the checks run, any relevant failure case, and what remains unverified. Use shareable evidence only. -->
+
+## Risk and rollout
+
+<!-- Note any data, access, compatibility or release impact. If this publishes on merge, identify the required approval and recovery plan. For routine changes, keep it brief. -->
