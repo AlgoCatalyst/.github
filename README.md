@@ -6,7 +6,7 @@ This repository holds the form you see when you propose a change on GitHub. Itâ€
 
 ## How to use the form
 
-When approved work starts, update the team ticket and verify its owner and status, even if the ticket has no project. Share a [draft pull request](https://docs.github.com/en/pull-requests/reference/pull-requests#draft-pull-requests) as soon as you have a useful change you can safely share. Link it from the ticket. Check both records as work changes, including after review and merge.
+When approved work starts, update the team ticket and verify its owner and status, even if the ticket has no project. Share a [draft pull request](https://docs.github.com/en/pull-requests/reference/pull-requests#draft-pull-requests) as soon as you have a useful change you can safely share. Check [automatic linkbacks](https://linear.app/docs/github#linkbacks) before connecting a private ticket. If privacy is uncertain, keep just the branch name and commit in the private record. Check both records as work changes, including after review and merge.
 
 1. In the repository where you made your change, open **Pull requests** and choose **New pull request**. Select your branch.
 2. In **Summary of changes**, say [what changed and why](https://google.github.io/eng-practices/review/developer/cl-descriptions.html#body-is-informative). Mention any code you reused, important decisions and what remains open.
