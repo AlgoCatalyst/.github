@@ -1,13 +1,29 @@
-# AlgoCatalyst organization defaults
+# AlgoCatalyst’s default pull request form
 
-GitHub uses this public repository’s [pull request template](PULL_REQUEST_TEMPLATE.md) when a repository has no template of its own. See [GitHub’s default file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file#about-default-community-health-files).
+This repository holds the form you see when you propose a change on GitHub. It’s for people writing or reviewing a pull request. A pull request, or PR, lets others check a change before it goes into the main version of a project.
 
-## Writing a useful pull request
+**There’s no app to run here.** To work on a product, open [that product’s repository](https://github.com/orgs/AlgoCatalyst/repositories).
 
-Explain the change and why it matters. Give reviewers a way to reproduce the result and state what remains untested. Call out rollout and recovery risks when applicable. Keep routine changes short. See [Google’s guidance on change descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html#body-is-informative).
+## How to use the form
 
-For private repositories, follow the product’s ticket rules. **In this public repository, keep internal ticket identifiers, links, product details and private data out of branches, commits, titles and descriptions.** Tracker integrations can expose linked content.
+1. In the repository where you made your change, open **Pull requests** and choose **New pull request**. Select your branch.
+2. In **Summary of changes**, say what someone will notice and why you changed it.
+3. In **Verification**, tell the reviewer exactly what to try, what should happen and what you couldn’t test.
+4. In **Risk and rollout**, say whether merging publishes anything and how to undo the change if it fails.
 
-## Maintaining this template
+[Read the form](PULL_REQUEST_TEMPLATE.md) · [How GitHub chooses the default](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file#about-default-community-health-files)
 
-Keep the paired summary comments around the summary heading for compatibility with existing automation. Keep evidence and risk notes outside that region. Review a rendered public and private example before changing it. The template prompts authors for evidence. Repository checks and reviewers determine whether work can merge.
+**This repository is public.** Leave private tickets, internal links and product details out of branch names, commit messages, titles and descriptions. In a private project, follow that project’s ticket instructions.
+
+<details>
+<summary>Changing the default form</summary>
+
+Open the `.github` repository folder in your editor. Open `PULL_REQUEST_TEMPLATE.md` at the top level. A project with its own template uses that template instead.
+
+Keep the two hidden summary comments around the summary heading. Existing tools use those comments to find the summary. Keep test and risk notes outside them.
+
+Preview a public example and a private example before merging. Make sure each gives a reviewer enough information to repeat the test. Use invented details for both examples. The form itself can’t run tests or approve a change.
+
+[Google’s guide to describing changes](https://google.github.io/eng-practices/review/developer/cl-descriptions.html#body-is-informative)
+
+</details>
