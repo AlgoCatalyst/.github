@@ -1,15 +1,16 @@
-<!-- Public repository? Omit private ticket identifiers, private links and internal details everywhere, including the title and branch name. -->
-<!-- In a private repository that requires Linear, put a single line here. Use Closes <TEAM>-<number> for completion, Part of <TEAM>-<number> for partial work, or Related to <TEAM>-<number> for a related decision. -->
+<!-- Public repository? Keep private IDs, links and internal details out of branches, commits, titles, descriptions and hidden comments. -->
+<!-- Only in a private repository requiring Linear, put one reference on the first visible line above the summary. Use Part of <TEAM>-<number> for unfinished work, Related to <TEAM>-<number> for reference only, or Closes <TEAM>-<number> only if merging finishes the ticket. -->
+<!-- Verify the link, owner and actual ticket status after opening, reviewing and merging. Avoid conflicting instructions in the title, description and commits. -->
 
 <!-- claude:summary:start -->
 ## Summary of changes
 
-<!-- What changes for the user or maintainer? Why now? -->
+<!-- What changed for users or maintainers? Why? Mention code or components reused. Cite shareable rules and original sources for key decisions. In a draft, say what remains open and what comes next. -->
 <!-- claude:summary:end -->
 
 ## Verification
 
-<!-- How can a reviewer confirm the result? Give the checks run, any relevant failure case, and what remains unverified. Use shareable evidence only. -->
+<!-- How can a reviewer repeat the checks? Give the revision, tools used, actual results, any failure case and what remains unverified. Use shareable evidence only. -->
 
 ## Risk and rollout
 
