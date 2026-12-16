@@ -22,8 +22,6 @@ When approved work starts, update the team ticket and verify its owner and statu
 
 Open the `.github` repository folder in your editor. Open `PULL_REQUEST_TEMPLATE.md` at the top level. A project with its own template uses that template instead.
 
-Keep the two hidden summary comments around the summary heading. Existing tools use those comments to find the summary. Keep test and risk notes outside them.
-
 Before merging, preview two examples with invented details and steps a reviewer can repeat. Check the raw public example for private details. In a private example that requires a ticket, check that the reference appears first, outside the summary. The form itself can’t run tests or approve a change.
 
 </details>
